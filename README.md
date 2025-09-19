@@ -1,2 +1,4 @@
-# My-first-repo
-Learning Github with devop
+a=20
+b=30
+c=40
+print(a-c)
